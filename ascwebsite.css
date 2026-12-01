@@ -9,6 +9,7 @@ body {
 
 .banner {
   display: flex;
+  font-weight: bold;
   justify-content: space-between;
   align-items: center;
   background-color: burlywood;
