@@ -31,7 +31,7 @@ body {
   grid-column: 1/3;
 }
 
-.quote.home {
+.quote {
   grid-column: 1/3;
   justify-items: center;
   font-style: italic;
