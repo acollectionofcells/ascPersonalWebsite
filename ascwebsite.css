@@ -50,3 +50,35 @@ body {
 .about body {
   display: grid;
 }
+
+.about-content {
+  width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h3.me,
+h3.extra {
+  border-bottom: solid 0.2rem;
+  border-top: solid 0.2rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-color: rgb(103, 103, 103);
+}
+
+.pet-pics,
+.family-pics {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.pet-pics img,
+.family-pics img {
+  width: 18%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  border-radius: 2rem;
+  border: solid 0.3rem;
+  border-color: rgb(103, 103, 103);
+}
